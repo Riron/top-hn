@@ -1,0 +1,9 @@
+{
+  "TELEGRAM_CHAT_ID": "",
+  "DELIVERY_ENABLED": false,
+  "HN_TOP": 30,
+  "HN_MIN_POINTS": 150,
+  "HN_MIN_COMMENTS": 0,
+  "HN_MAX_AGE_HOURS": 48,
+  "MAX_POSTS_PER_CHECK": 2
+}
