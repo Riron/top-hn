@@ -16,7 +16,7 @@ export async function sendStory(token: string, chat: string, story: Story): Prom
   const discussion = discussionUrl(story.id);
   const title = escapeHtml(story.title.slice(0, 1000));
   const text = `<b><a href="${escapeHtml(story.url ?? discussion)}">${title}</a></b>\n` +
-    `${story.points} points · ${story.comments} comments · <a href="${discussion}">HN discussion</a>`;
+    `${story.points} points · ${story.comments} comments\nHN discussion: ${escapeHtml(discussion)}`;
 
   try {
     const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
